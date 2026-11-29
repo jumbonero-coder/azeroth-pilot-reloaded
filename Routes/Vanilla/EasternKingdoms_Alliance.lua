@@ -5494,8 +5494,7 @@ APR.RouteQuestStepList["56-Wetlands"] = {
             _index = 54,
         },
         {
-            Qpart = { [26189] = { 1 } },
-            Fillers = { [26189] = { 2 } },
+            Qpart = { [26189] = { 1, 2 } },
             Coord = { x = -2595.2, y = -3646.2 },
             Range = 0.69,
             _index = 55,
