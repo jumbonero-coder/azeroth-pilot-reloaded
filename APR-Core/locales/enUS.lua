@@ -4,3 +4,4 @@ if not L then return end
 --@localization(locale="enUS", format="lua_additive_table", handle-unlocalized="ignore")@
 
 L["BC06 - Shadowmoon Valley"] = "BC06 - Shadowmoon Valley"
+L["BC07 - Netherstorm"] = "BC07 - Netherstorm"

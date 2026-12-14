@@ -47,6 +47,7 @@
     <Script file="Routes/TheBurningCrusade/TheBurningCrusade_Nagrand_Horde.lua"/>
     <Script file="Routes/TheBurningCrusade/TheBurningCrusade_Blades_Edge_Mountains_Horde.lua"/>
     <Script file="Routes/TheBurningCrusade/TheBurningCrusade_Shadowmoon_Valley_Horde.lua"/>
+    <Script file="Routes/TheBurningCrusade/TheBurningCrusade_Netherstorm_Horde.lua"/>
 
     <Script file="Routes/TheWarWithin/Arathi_Highlands_Returning_Player.lua"/>
     <Script file="Routes/TheWarWithin/TheWarWithin-Isle-of-Dorn.lua"/>

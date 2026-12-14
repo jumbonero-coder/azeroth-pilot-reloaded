@@ -9,7 +9,7 @@ APR.RouteQuestStepList["104-BC-6-Horde"] = {
     },
     mapID = 104,
     conditions = { Faction = "Horde", Level = 25 },
-    nextRoute = {},
+    nextRoute = { "109-BC-7-Horde" },
     steps = {
         {
             Note = "If Shattrath faction is still unchosen, pledge to the Scryers before the Sanctum steps. Aldor characters follow the Aldor steps.",
