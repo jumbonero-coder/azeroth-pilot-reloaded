@@ -209,7 +209,7 @@ APR.RouteQuestStepList["104-BC-6-Horde"] = {
         },
         {
             Qpart = { [10624] = { 1 } },
-            Fillers = { [10660] = { 1 }, [10702] = { 1, 2, 3 } },
+            Fillers = { [10660] = { 1 }, [10702] = { 1 } },
             Coord = { x = 2190.0, y = -3436.6 },
             Range = 40,
             Zone = 104,
@@ -217,7 +217,7 @@ APR.RouteQuestStepList["104-BC-6-Horde"] = {
         },
         {
             Qpart = { [10660] = { 1 } },
-            Fillers = { [10624] = { 1 }, [10702] = { 1, 2, 3 } },
+            Fillers = { [10624] = { 1 }, [10702] = { 1 } },
             Coord = { x = 2190.0, y = -3436.6 },
             Range = 45,
             Zone = 104,
@@ -629,7 +629,7 @@ APR.RouteQuestStepList["104-BC-6-Horde"] = {
             _index = 91,
         },
         {
-            Qpart = { [10702] = { 1, 2, 3 } },
+            Qpart = { [10702] = { 1 } },
             Fillers = { [10624] = { 1 }, [10660] = { 1 } },
             Coord = { x = 595.0, y = -2772.9 },
             Range = 90,
