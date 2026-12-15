@@ -47,7 +47,9 @@
     <Script file="Routes/TheBurningCrusade/TheBurningCrusade_Terokkar_Forest_Horde.lua"/>
     <Script file="Routes/TheBurningCrusade/TheBurningCrusade_Terokkar_Forest_Alliance.lua"/>
     <Script file="Routes/TheBurningCrusade/TheBurningCrusade_Nagrand_Horde.lua"/>
+    <Script file="Routes/TheBurningCrusade/TheBurningCrusade_Nagrand_Alliance.lua"/>
     <Script file="Routes/TheBurningCrusade/TheBurningCrusade_Blades_Edge_Mountains_Horde.lua"/>
+    <Script file="Routes/TheBurningCrusade/TheBurningCrusade_Blades_Edge_Mountains_Alliance.lua"/>
     <Script file="Routes/TheBurningCrusade/TheBurningCrusade_Shadowmoon_Valley_Horde.lua"/>
     <Script file="Routes/TheBurningCrusade/TheBurningCrusade_Netherstorm_Horde.lua"/>
 
