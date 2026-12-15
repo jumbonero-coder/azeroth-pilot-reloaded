@@ -2765,6 +2765,7 @@ APR.RouteQuestStepList["109-BC-7-Alliance"] = {
         },
         {
             Qpart = { [10422] = { 1 } },
+            Button = { ["10422-1"] = 29482 },
             Range = 40,
             Coord = { x = 2508.0, y = 3914.2 },
             Zone = 109,
@@ -2939,6 +2940,7 @@ APR.RouteQuestStepList["109-BC-7-Alliance"] = {
         },
         {
             Qpart = { [10271] = { 1 } },
+            Button = { ["10271-1"] = 69825 },
             Range = 40,
             Coord = { x = 1433.7, y = 4010.1 },
             Zone = 109,

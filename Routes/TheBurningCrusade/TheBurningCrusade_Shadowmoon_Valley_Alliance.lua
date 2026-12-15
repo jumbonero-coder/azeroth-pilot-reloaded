@@ -1057,6 +1057,7 @@ APR.RouteQuestStepList["104-BC-6-Alliance"] = {
         },
         {
             Qpart = { [10688] = { 1 } },
+            Button = { ["10688-1"] = 30811 },
             AnyOf = { { AllOf = { { IsQuestCompleted = 10552 }, { IsQuestUncompleted = 10551 } } }, { IsQuestCompleted = 10553 } },
             Coord = { x = 375.0, y = -3828.9 },
             Range = 20,
