@@ -45,6 +45,7 @@ APR.RouteQuestStepList["104-BC-6-Alliance"] = {
         },
         {
             Not = { IsOneOfQuestsCompleted = { 10551, 10552 } },
+            AllOf = { { IsQuestNotOnQuest = 10551 }, { IsQuestNotOnQuest = 10552 } },
             Note = "Choose one Shattrath faction. Turn in Allegiance to the Aldor or Allegiance to the Scryers. Later steps follow that pledge.",
             Coord = { x = 5419.4, y = -1859.7 },
             Zone = 111,
@@ -52,13 +53,14 @@ APR.RouteQuestStepList["104-BC-6-Alliance"] = {
         },
         {
             Not = { IsQuestCompleted = 10552 },
+            AllOf = { { IsQuestNotOnQuest = 10551 }, { IsQuestNotOnQuest = 10552 } },
             PickUp = { 10551 },
             Coord = { x = 5419.4, y = -1859.7 },
             Zone = 111,
             _index = 7,
         },
         {
-            Not = { IsQuestCompleted = 10552 },
+            IsQuestOnQuest = 10551,
             Done = { 10551 },
             Coord = { x = 5419.4, y = -1859.7 },
             Zone = 111,
@@ -66,13 +68,14 @@ APR.RouteQuestStepList["104-BC-6-Alliance"] = {
         },
         {
             Not = { IsQuestCompleted = 10551 },
+            AllOf = { { IsQuestNotOnQuest = 10551 }, { IsQuestNotOnQuest = 10552 } },
             PickUp = { 10552 },
             Coord = { x = 5419.4, y = -1859.7 },
             Zone = 111,
             _index = 9,
         },
         {
-            Not = { IsQuestCompleted = 10551 },
+            IsQuestOnQuest = 10552,
             Done = { 10552 },
             Coord = { x = 5419.4, y = -1859.7 },
             Zone = 111,
