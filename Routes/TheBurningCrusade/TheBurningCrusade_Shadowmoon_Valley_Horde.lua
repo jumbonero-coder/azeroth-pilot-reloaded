@@ -195,6 +195,7 @@ APR.RouteQuestStepList["104-BC-6-Horde"] = {
         },
         {
             Qpart = { [10595] = { 1 } },
+            ExtraLineText = "Infernals fighting the scouts at the village gate do not count. Kill the ones on the road to the south.",
             Coord = { x = 2184.5, y = -3718.9 },
             Range = 80,
             Zone = 104,
