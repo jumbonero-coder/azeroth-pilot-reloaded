@@ -363,7 +363,7 @@ APR.RouteQuestStepList["104-BC-6-Horde"] = {
         },
         {
             Qpart = { [10597] = { 2 } },
-            Coord = { x = 2778.5, y = -3462.2 },
+            Coord = { x = 3004.0, y = -3249.6 },
             Range = 8,
             Zone = 104,
             _index = 51,
