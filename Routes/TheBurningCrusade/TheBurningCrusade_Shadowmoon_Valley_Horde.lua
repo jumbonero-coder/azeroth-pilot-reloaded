@@ -1036,6 +1036,7 @@ APR.RouteQuestStepList["104-BC-6-Horde"] = {
         },
         {
             Qpart = { [10570] = { 1 } },
+            Button = { ["10570-1"] = 30616 },
             Coord = { x = 1530.0, y = -4059.9 },
             Range = 20,
             Zone = 104,
@@ -1055,7 +1056,7 @@ APR.RouteQuestStepList["104-BC-6-Horde"] = {
         },
         {
             Qpart = { [10576] = { 1 } },
-            Coord = { x = 1392.5, y = -4327.6 },
+            Coord = { x = 1519.3, y = -4148.6 },
             Range = 45,
             Zone = 104,
             _index = 157,
@@ -1074,6 +1075,7 @@ APR.RouteQuestStepList["104-BC-6-Horde"] = {
         },
         {
             Qpart = { [10577] = { 1 } },
+            Button = { ["10577-1"] = 30639 },
             Coord = { x = 1667.5, y = -4584.2 },
             Range = 12,
             Zone = 104,
