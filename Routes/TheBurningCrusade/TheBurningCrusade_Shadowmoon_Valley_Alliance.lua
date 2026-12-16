@@ -249,6 +249,7 @@ APR.RouteQuestStepList["104-BC-6-Alliance"] = {
         },
         {
             Qpart = { [10703] = { 1 } },
+            Fillers = { [10642] = { 1 }, [10661] = { 1 } },
             Range = 40,
             Coord = { x = 2380.9, y = -3428.2 },
             Zone = 104,
@@ -288,6 +289,7 @@ APR.RouteQuestStepList["104-BC-6-Alliance"] = {
         },
         {
             Qpart = { [10661] = { 1 } },
+            Fillers = { [10642] = { 1 }, [10703] = { 1 } },
             Range = 40,
             Coord = { x = 2572.2, y = -3402.5 },
             Zone = 104,
@@ -295,6 +297,7 @@ APR.RouteQuestStepList["104-BC-6-Alliance"] = {
         },
         {
             Qpart = { [10642] = { 1 } },
+            Fillers = { [10661] = { 1 }, [10703] = { 1 } },
             Range = 40,
             Coord = { x = 2575.6, y = -3397.4 },
             Zone = 104,
@@ -302,6 +305,7 @@ APR.RouteQuestStepList["104-BC-6-Alliance"] = {
         },
         {
             Qpart = { [10661] = { 1 } },
+            Fillers = { [10642] = { 1 }, [10703] = { 1 } },
             Range = 40,
             Coord = { x = 2572.2, y = -3402.5 },
             Zone = 104,
@@ -309,6 +313,7 @@ APR.RouteQuestStepList["104-BC-6-Alliance"] = {
         },
         {
             Qpart = { [10703] = { 1 } },
+            Fillers = { [10642] = { 1 }, [10661] = { 1 } },
             Range = 40,
             Coord = { x = 2380.9, y = -3428.2 },
             Zone = 104,
@@ -822,7 +827,7 @@ APR.RouteQuestStepList["104-BC-6-Alliance"] = {
             Qpart = { [10481] = { 1 } },
             Button = { ["10481-1"] = 30094 },
             Range = 40,
-            Coord = { x = 933.2, y = -4503.9 },
+            Coord = { x = 790.2, y = -4218.6 },
             Zone = 104,
             _index = 122,
         },
