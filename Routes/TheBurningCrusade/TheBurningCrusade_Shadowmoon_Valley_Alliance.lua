@@ -1555,6 +1555,7 @@ APR.RouteQuestStepList["104-BC-6-Alliance"] = {
         {
             Qpart = { [10577] = { 1 } },
             Button = { ["10577-1"] = 30639 },
+            Not = { IsQuestReadyForTurnIn = 10577 },
             Range = 40,
             Coord = { x = 1670.2, y = -4578.7 },
             Zone = 104,

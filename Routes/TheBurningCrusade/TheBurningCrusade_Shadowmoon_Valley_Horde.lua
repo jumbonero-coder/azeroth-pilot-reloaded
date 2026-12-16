@@ -1076,6 +1076,7 @@ APR.RouteQuestStepList["104-BC-6-Horde"] = {
         {
             Qpart = { [10577] = { 1 } },
             Button = { ["10577-1"] = 30639 },
+            Not = { IsQuestReadyForTurnIn = 10577 },
             Coord = { x = 1667.5, y = -4584.2 },
             Range = 12,
             Zone = 104,
