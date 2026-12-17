@@ -856,7 +856,7 @@ APR.RouteQuestStepList["104-BC-6-Alliance"] = {
         {
             PickUp = { 10807 },
             AnyOf = { { IsQuestCompleted = 10552 }, { IsQuestCompleted = 10553 } },
-            Coord = { x = 1211.0, y = -4081.9 },
+            Coord = { x = 1214.6, y = -4080.3 },
             Zone = 104,
             _index = 126,
         },
@@ -997,14 +997,14 @@ APR.RouteQuestStepList["104-BC-6-Alliance"] = {
         {
             Done = { 10807 },
             AnyOf = { { IsQuestCompleted = 10552 }, { IsQuestCompleted = 10553 } },
-            Coord = { x = 1211.0, y = -4081.9 },
+            Coord = { x = 1214.6, y = -4080.3 },
             Zone = 104,
             _index = 145,
         },
         {
             PickUp = { 10817 },
             AnyOf = { { IsQuestCompleted = 10552 }, { IsQuestCompleted = 10553 } },
-            Coord = { x = 1211.0, y = -4081.9 },
+            Coord = { x = 1214.6, y = -4080.3 },
             Zone = 104,
             _index = 146,
         },
@@ -1047,7 +1047,7 @@ APR.RouteQuestStepList["104-BC-6-Alliance"] = {
         {
             Done = { 10817 },
             AnyOf = { { IsQuestCompleted = 10552 }, { IsQuestCompleted = 10553 } },
-            Coord = { x = 1211.0, y = -4081.9 },
+            Coord = { x = 1214.6, y = -4080.3 },
             Zone = 104,
             _index = 150,
         },
