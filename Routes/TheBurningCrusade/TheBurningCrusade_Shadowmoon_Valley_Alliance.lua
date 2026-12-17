@@ -211,12 +211,6 @@ APR.RouteQuestStepList["104-BC-6-Alliance"] = {
             _index = 27,
         },
         {
-            PickUp = { 10648 },
-            Coord = { x = 2118.5, y = -3925.3 },
-            Zone = 104,
-            _index = 28,
-        },
-        {
             PickUp = { 10661 },
             Coord = { x = 2210.9, y = -3971.2 },
             Zone = 104,
@@ -1731,13 +1725,6 @@ APR.RouteQuestStepList["104-BC-6-Alliance"] = {
             _index = 253,
         },
         {
-            Qpart = { [10648] = { 1 } },
-            Range = 40,
-            Coord = { x = 1195.6, y = -3759.6 },
-            Zone = 104,
-            _index = 254,
-        },
-        {
             Done = { 10578 },
             Coord = { x = 1612.5, y = -4046.0 },
             Zone = 104,
@@ -1748,12 +1735,6 @@ APR.RouteQuestStepList["104-BC-6-Alliance"] = {
             Coord = { x = 1612.5, y = -4046.0 },
             Zone = 104,
             _index = 256,
-        },
-        {
-            Done = { 10648 },
-            Coord = { x = 2119.6, y = -3927.5 },
-            Zone = 104,
-            _index = 257,
         },
         {
             Done = { 10645 },

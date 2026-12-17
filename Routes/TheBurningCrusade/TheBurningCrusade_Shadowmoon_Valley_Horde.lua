@@ -164,12 +164,6 @@ APR.RouteQuestStepList["104-BC-6-Horde"] = {
             _index = 20,
         },
         {
-            PickUp = { 10647 },
-            Coord = { x = 2553.0, y = -3077.3 },
-            Zone = 104,
-            _index = 21,
-        },
-        {
             PickUp = { 10760 },
             Coord = { x = 2520.0, y = -3040.6 },
             Zone = 104,
@@ -1113,19 +1107,6 @@ APR.RouteQuestStepList["104-BC-6-Horde"] = {
             Coord = { x = 1024.0, y = -4543.9 },
             Zone = 104,
             _index = 165,
-        },
-        {
-            Qpart = { [10647] = { 1 } },
-            Coord = { x = 1195.6, y = -3759.6 },
-            Range = 40,
-            Zone = 104,
-            _index = 166,
-        },
-        {
-            Done = { 10647 },
-            Coord = { x = 2553.0, y = -3080.9 },
-            Zone = 104,
-            _index = 167,
         },
         {
             Qpart = { [10673] = { 1 } },
