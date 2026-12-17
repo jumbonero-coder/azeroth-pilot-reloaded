@@ -256,21 +256,21 @@ APR.RouteQuestStepList["108-BC-3-Horde"] = {
         },
         {
             PickUp = { 10553 },
-            AnyOf = { { AllOf = { { IsQuestCompleted = 10552 }, { IsQuestUncompleted = 10551 } } }, { IsQuestCompleted = 10553 } },
+            AnyOf = { { IsQuestCompleted = 10552 }, { IsQuestCompleted = 10553 } },
             Coord = { x = 5419.4, y = -1859.7 },
             Zone = 111,
             _index = 33,
         },
         {
             Done = { 10553 },
-            AnyOf = { { AllOf = { { IsQuestCompleted = 10552 }, { IsQuestUncompleted = 10551 } } }, { IsQuestCompleted = 10553 } },
+            AnyOf = { { IsQuestCompleted = 10552 }, { IsQuestCompleted = 10553 } },
             Coord = { x = 5576.2, y = -2272.5 },
             Zone = 111,
             _index = 34,
         },
         {
             PickUp = { 10412 },
-            AnyOf = { { AllOf = { { IsQuestCompleted = 10552 }, { IsQuestUncompleted = 10551 } } }, { IsQuestCompleted = 10553 } },
+            AnyOf = { { IsQuestCompleted = 10552 }, { IsQuestCompleted = 10553 } },
             Coord = { x = 5542.2, y = -2182.8 },
             Zone = 111,
             _index = 35,
@@ -503,7 +503,7 @@ APR.RouteQuestStepList["108-BC-3-Horde"] = {
         },
         {
             Qpart = { [10412] = { 1 } },
-            AnyOf = { { AllOf = { { IsQuestCompleted = 10552 }, { IsQuestUncompleted = 10551 } } }, { IsQuestCompleted = 10553 } },
+            AnyOf = { { IsQuestCompleted = 10552 }, { IsQuestCompleted = 10553 } },
             Coord = { x = 3227.8, y = -2353 },
             Range = 40,
             Zone = 108,
@@ -553,7 +553,7 @@ APR.RouteQuestStepList["108-BC-3-Horde"] = {
         },
         {
             Done = { 10412 },
-            AnyOf = { { AllOf = { { IsQuestCompleted = 10552 }, { IsQuestUncompleted = 10551 } } }, { IsQuestCompleted = 10553 } },
+            AnyOf = { { IsQuestCompleted = 10552 }, { IsQuestCompleted = 10553 } },
             Coord = { x = 5542.2, y = -2182.8 },
             Zone = 111,
             _index = 78,
